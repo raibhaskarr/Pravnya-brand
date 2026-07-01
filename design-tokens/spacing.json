@@ -1,0 +1,17 @@
+{
+  "source": "PranTrackingSystem/frontend/src/styles/tokens.ts",
+  "status": "provisional-canonical",
+  "spacing": {
+    "1": "2px",
+    "2": "4px",
+    "3": "8px",
+    "4": "12px",
+    "5": "16px",
+    "6": "20px",
+    "7": "24px",
+    "8": "32px",
+    "9": "40px",
+    "10": "48px",
+    "11": "64px"
+  }
+}

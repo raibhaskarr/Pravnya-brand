@@ -1,0 +1,11 @@
+{
+  "source": "PranTrackingSystem/frontend/src/styles/tokens.ts",
+  "status": "provisional-canonical",
+  "durationMs": {
+    "fast": 120,
+    "base": 200,
+    "slow": 340,
+    "enter": 260,
+    "exit": 180
+  }
+}

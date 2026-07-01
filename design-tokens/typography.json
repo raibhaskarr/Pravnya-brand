@@ -1,0 +1,35 @@
+{
+  "source": "PranTrackingSystem/frontend/src/styles/tokens.ts",
+  "status": "provisional-canonical",
+  "fontFamily": {
+    "product": "\"Manrope\", \"Plus Jakarta Sans\", \"Segoe UI\", sans-serif",
+    "marketingDisplay": "\"Fraunces\", Georgia, \"Times New Roman\", serif",
+    "marketingBody": "\"Plus Jakarta Sans\", Inter, ui-sans-serif, system-ui, sans-serif",
+    "technical": "\"JetBrains Mono\", \"SFMono-Regular\", Consolas, monospace"
+  },
+  "fontSize": {
+    "display": "clamp(2rem, 8vw, 2.6rem)",
+    "h1": "clamp(1.5rem, 5vw, 1.9rem)",
+    "h2": "1.2rem",
+    "h3": "1rem",
+    "bodyLg": "0.96rem",
+    "body": "0.88rem",
+    "bodySm": "0.82rem",
+    "caption": "0.76rem",
+    "eyebrow": "0.70rem",
+    "number": "1.6rem"
+  },
+  "fontWeight": {
+    "regular": 400,
+    "medium": 500,
+    "bold": 700,
+    "heavy": 800,
+    "black": 900
+  },
+  "lineHeight": {
+    "tight": 1.1,
+    "snug": 1.3,
+    "normal": 1.5,
+    "relaxed": 1.6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "source": "PranTrackingSystem/frontend/src/styles/tokens.ts",
+  "status": "provisional-canonical",
+  "icon": {
+    "xs": { "size": 14, "strokeWidth": 2.0 },
+    "sm": { "size": 16, "strokeWidth": 1.8 },
+    "base": { "size": 18, "strokeWidth": 1.8 },
+    "md": { "size": 20, "strokeWidth": 1.75 },
+    "lg": { "size": 24, "strokeWidth": 1.75 },
+    "xl": { "size": 28, "strokeWidth": 1.5 },
+    "hero": { "size": 32, "strokeWidth": 1.5 }
+  },
+  "libraries": {
+    "productFrontend": "lucide-react",
+    "marketingWebsite": "@phosphor-icons/react primary, lucide-react fallback"
+  }
+}

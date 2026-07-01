@@ -1,0 +1,13 @@
+{
+  "source": "PranTrackingSystem/frontend/src/styles/tokens.ts",
+  "status": "provisional-canonical",
+  "radius": {
+    "xs": "6px",
+    "sm": "10px",
+    "md": "14px",
+    "lg": "18px",
+    "xl": "22px",
+    "2xl": "28px",
+    "pill": "9999px"
+  }
+}
